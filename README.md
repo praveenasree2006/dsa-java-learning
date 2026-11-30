@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0088-merge-sorted-array) |
+| [0135-candy](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0135-candy) |
 | [0149-max-points-on-a-line](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0149-max-points-on-a-line) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
@@ -496,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0011-container-with-most-water) |
+| [0135-candy](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0135-candy) |
 | [0316-remove-duplicate-letters](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0316-remove-duplicate-letters) |
 | [0321-create-maximum-number](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0321-create-maximum-number) |
 | [0324-wiggle-sort-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0324-wiggle-sort-ii) |
