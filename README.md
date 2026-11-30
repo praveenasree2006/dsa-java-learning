@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0012-integer-to-roman) |
 | [0149-max-points-on-a-line](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0149-max-points-on-a-line) |
 | [0166-fraction-to-recurring-decimal](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0166-fraction-to-recurring-decimal) |
