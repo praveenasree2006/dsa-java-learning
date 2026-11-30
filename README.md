@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0015-3sum) |
 | [0041-first-missing-positive](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0042-trapping-rain-water) |
@@ -485,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0011-container-with-most-water) |
 | [0316-remove-duplicate-letters](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0316-remove-duplicate-letters) |
 | [0321-create-maximum-number](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0321-create-maximum-number) |
 | [0324-wiggle-sort-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0324-wiggle-sort-ii) |
@@ -706,6 +708,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0042-trapping-rain-water) |
