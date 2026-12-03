@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0088-merge-sorted-array) |
+| [0118-pascals-triangle](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0118-pascals-triangle) |
 | [0135-candy](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0135-candy) |
 | [0149-max-points-on-a-line](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0149-max-points-on-a-line) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -336,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0042-trapping-rain-water) |
+| [0118-pascals-triangle](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0118-pascals-triangle) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0221-maximal-square](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0221-maximal-square) |
 | [0233-number-of-digit-one](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0233-number-of-digit-one) |
