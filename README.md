@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0494-target-sum) |
 | [0502-ipo](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0502-ipo) |
+| [0503-next-greater-element-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0503-next-greater-element-ii) |
 | [0517-super-washing-machines](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0517-super-washing-machines) |
 | [0546-remove-boxes](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0546-remove-boxes) |
 | [0566-reshape-the-matrix](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0566-reshape-the-matrix) |
@@ -545,6 +546,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0445-add-two-numbers-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0445-add-two-numbers-ii) |
 | [0456-132-pattern](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0456-132-pattern) |
 | [0488-zuma-game](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0488-zuma-game) |
+| [0503-next-greater-element-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0503-next-greater-element-ii) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0591-tag-validator](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0591-tag-validator) |
@@ -1155,6 +1157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0321-create-maximum-number](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0321-create-maximum-number) |
 | [0402-remove-k-digits](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0456-132-pattern) |
+| [0503-next-greater-element-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0503-next-greater-element-ii) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
