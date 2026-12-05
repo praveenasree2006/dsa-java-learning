@@ -259,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0920-number-of-music-playlists](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0920-number-of-music-playlists) |
 | [0927-three-equal-parts](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0927-three-equal-parts) |
 | [1030-matrix-cells-in-distance-order](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1030-matrix-cells-in-distance-order) |
+| [1137-n-th-tribonacci-number](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1137-n-th-tribonacci-number) |
 | [1175-prime-arrangements](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1175-prime-arrangements) |
 | [1201-ugly-number-iii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1201-ugly-number-iii) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0920-number-of-music-playlists](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0920-number-of-music-playlists) |
 | [0956-tallest-billboard](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0956-tallest-billboard) |
 | [0968-binary-tree-cameras](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0968-binary-tree-cameras) |
+| [1137-n-th-tribonacci-number](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1137-n-th-tribonacci-number) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -979,6 +981,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0464-can-i-win](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0464-can-i-win) |
 | [0488-zuma-game](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0488-zuma-game) |
 | [0546-remove-boxes](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0546-remove-boxes) |
+| [1137-n-th-tribonacci-number](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1137-n-th-tribonacci-number) |
 ## Simulation
 |  |
 | ------- |
