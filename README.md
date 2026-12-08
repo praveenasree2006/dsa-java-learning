@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0015-3sum) |
+| [0036-valid-sudoku](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0088-merge-sorted-array) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0036-valid-sudoku](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0041-first-missing-positive) |
 | [0126-word-ladder-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0127-word-ladder) |
@@ -1080,6 +1082,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0036-valid-sudoku) |
 | [0212-word-search-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0212-word-search-ii) |
 | [0221-maximal-square](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0240-search-a-2d-matrix-ii) |
