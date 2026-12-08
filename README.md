@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1266-minimum-time-visiting-all-points](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1266-minimum-time-visiting-all-points) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
 | [1352-product-of-the-last-k-numbers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -351,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0868-binary-gap) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1018-binary-prefix-divisible-by-5) |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
 | [1763-longest-nice-substring](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1763-longest-nice-substring) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -394,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0956-tallest-billboard](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0956-tallest-billboard) |
 | [0968-binary-tree-cameras](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0968-binary-tree-cameras) |
 | [1137-n-th-tribonacci-number](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1137-n-th-tribonacci-number) |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -1099,6 +1102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0999-available-captures-for-rook](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0999-available-captures-for-rook) |
 | [1030-matrix-cells-in-distance-order](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1030-matrix-cells-in-distance-order) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
 | [1572-matrix-diagonal-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1572-matrix-diagonal-sum) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3665-twisted-mirror-path-count](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3665-twisted-mirror-path-count) |
@@ -1256,6 +1260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0464-can-i-win](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0464-can-i-win) |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
 ## Sqrt Decomposition
 |  |
 | ------- |
@@ -1341,4 +1346,44 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0432-all-oone-data-structure](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0432-all-oone-data-structure) |
+## Maximum Flow
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
+## Maximum Matching
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
+## Bipartite Graph
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
+## Edmonds–Karp Algorithm
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
+## MPM Algorithm
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
+## Push-Relabel Algorithm
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
+## Minimum Cut
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
+## Matching (Graph)
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
+## Flow Network
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
+## Dinic's Algorithm
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
 <!---LeetCode Topics End-->
