@@ -575,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3983-subsequence-after-one-replacement) |
 ## Enumeration
 |  |
 | ------- |
@@ -909,6 +910,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2540-minimum-common-value](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2540-minimum-common-value) |
 | [3884-first-matching-character-from-both-ends](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3983-subsequence-after-one-replacement) |
 ## Pigeonhole Principle
 |  |
 | ------- |
