@@ -286,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0927-three-equal-parts](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0927-three-equal-parts) |
 | [0976-largest-perimeter-triangle](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0976-largest-perimeter-triangle) |
 | [1030-matrix-cells-in-distance-order](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1030-matrix-cells-in-distance-order) |
+| [1103-distribute-candies-to-people](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1103-distribute-candies-to-people) |
 | [1137-n-th-tribonacci-number](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1137-n-th-tribonacci-number) |
 | [1175-prime-arrangements](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1175-prime-arrangements) |
 | [1201-ugly-number-iii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1201-ugly-number-iii) |
@@ -1061,6 +1062,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0657-robot-return-to-origin](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0657-robot-return-to-origin) |
 | [0867-transpose-matrix](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0867-transpose-matrix) |
 | [0999-available-captures-for-rook](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0999-available-captures-for-rook) |
+| [1103-distribute-candies-to-people](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1103-distribute-candies-to-people) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [2295-replace-elements-in-an-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3360-stone-removal-game) |
