@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1773-count-items-matching-a-rule](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1773-count-items-matching-a-rule) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1882-process-tasks-using-servers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1882-process-tasks-using-servers) |
+| [1992-find-all-groups-of-farmland](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2097-valid-arrangement-of-pairs) |
@@ -776,6 +777,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0993-cousins-in-binary-tree](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0993-cousins-in-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2097-valid-arrangement-of-pairs) |
 ## Binary Tree
 |  |
@@ -846,6 +848,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1096-brace-expansion-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1992-find-all-groups-of-farmland) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -1148,6 +1151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
 | [1572-matrix-diagonal-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1572-matrix-diagonal-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3665-twisted-mirror-path-count](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3665-twisted-mirror-path-count) |
