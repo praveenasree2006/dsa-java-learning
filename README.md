@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1030-matrix-cells-in-distance-order](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1030-matrix-cells-in-distance-order) |
+| [1051-height-checker](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1051-height-checker) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1184-distance-between-bus-stops](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1184-distance-between-bus-stops) |
 | [1202-smallest-string-with-swaps](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1202-smallest-string-with-swaps) |
@@ -705,6 +706,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1030-matrix-cells-in-distance-order](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1030-matrix-cells-in-distance-order) |
+| [1051-height-checker](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1051-height-checker) |
 | [1096-brace-expansion-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -1053,6 +1055,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0451-sort-characters-by-frequency) |
 | [0819-most-common-word](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1051-height-checker](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1051-height-checker) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1189-maximum-number-of-balloons) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1221-split-a-string-in-balanced-strings) |
@@ -1471,4 +1474,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0881-boats-to-save-people) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
