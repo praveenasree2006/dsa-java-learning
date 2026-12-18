@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0436-find-right-interval](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0436-find-right-interval) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0456-132-pattern](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0456-132-pattern) |
+| [0457-circular-array-loop](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0457-circular-array-loop) |
 | [0475-heaters](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0475-heaters) |
 | [0480-sliding-window-median](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0480-sliding-window-median) |
 | [0485-max-consecutive-ones](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0485-max-consecutive-ones) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0433-minimum-genetic-mutation](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0433-minimum-genetic-mutation) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0451-sort-characters-by-frequency) |
+| [0457-circular-array-loop](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0457-circular-array-loop) |
 | [0480-sliding-window-median](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0480-sliding-window-median) |
 | [0491-non-decreasing-subsequences](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0491-non-decreasing-subsequences) |
 | [0508-most-frequent-subtree-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0508-most-frequent-subtree-sum) |
@@ -955,6 +957,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0295-find-median-from-data-stream) |
 | [0321-create-maximum-number](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0321-create-maximum-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0345-reverse-vowels-of-a-string) |
+| [0457-circular-array-loop](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0457-circular-array-loop) |
 | [0475-heaters](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0475-heaters) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -981,6 +984,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0287-find-the-duplicate-number) |
+| [0457-circular-array-loop](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0457-circular-array-loop) |
 ## Database
 |  |
 | ------- |
