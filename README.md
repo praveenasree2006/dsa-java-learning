@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1018-binary-prefix-divisible-by-5](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1030-matrix-cells-in-distance-order](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1030-matrix-cells-in-distance-order) |
 | [1051-height-checker](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1051-height-checker) |
+| [1090-largest-values-from-labels](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1090-largest-values-from-labels) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1184-distance-between-bus-stops](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1184-distance-between-bus-stops) |
 | [1202-smallest-string-with-swaps](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1202-smallest-string-with-swaps) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0924-minimize-malware-spread](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0924-minimize-malware-spread) |
 | [0929-unique-email-addresses](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0929-unique-email-addresses) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [1090-largest-values-from-labels](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1090-largest-values-from-labels) |
 | [1096-brace-expansion-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1096-brace-expansion-ii) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1189-maximum-number-of-balloons) |
@@ -684,6 +686,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0976-largest-perimeter-triangle](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1090-largest-values-from-labels](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1090-largest-values-from-labels) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -726,6 +729,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1030-matrix-cells-in-distance-order](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1030-matrix-cells-in-distance-order) |
 | [1051-height-checker](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1051-height-checker) |
+| [1090-largest-values-from-labels](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1090-largest-values-from-labels) |
 | [1096-brace-expansion-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -1080,6 +1084,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1051-height-checker](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1051-height-checker) |
+| [1090-largest-values-from-labels](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1090-largest-values-from-labels) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1189-maximum-number-of-balloons) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1221-split-a-string-in-balanced-strings) |
