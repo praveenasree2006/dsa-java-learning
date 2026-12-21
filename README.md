@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0598-range-addition-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0598-range-addition-ii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0605-can-place-flowers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0605-can-place-flowers) |
+| [0638-shopping-offers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0638-shopping-offers) |
 | [0643-maximum-average-subarray-i](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0643-maximum-average-subarray-i) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0674-longest-continuous-increasing-subsequence) |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0461-hamming-distance](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0461-hamming-distance) |
 | [0464-can-i-win](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0464-can-i-win) |
 | [0491-non-decreasing-subsequences](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0491-non-decreasing-subsequences) |
+| [0638-shopping-offers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0638-shopping-offers) |
 | [0693-binary-number-with-alternating-bits](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0868-binary-gap) |
@@ -440,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0552-student-attendance-record-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0552-student-attendance-record-ii) |
 | [0600-non-negative-integers-without-consecutive-ones](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0600-non-negative-integers-without-consecutive-ones) |
 | [0629-k-inverse-pairs-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0629-k-inverse-pairs-array) |
+| [0638-shopping-offers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0638-shopping-offers) |
 | [0639-decode-ways-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0639-decode-ways-ii) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0678-valid-parenthesis-string) |
@@ -1117,6 +1120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0357-count-numbers-with-unique-digits](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0357-count-numbers-with-unique-digits) |
 | [0491-non-decreasing-subsequences](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0491-non-decreasing-subsequences) |
 | [0494-target-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0494-target-sum) |
+| [0638-shopping-offers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0638-shopping-offers) |
 | [0679-24-game](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0679-24-game) |
 | [1096-brace-expansion-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1096-brace-expansion-ii) |
 ## Memoization
@@ -1128,6 +1132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0464-can-i-win](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0464-can-i-win) |
 | [0488-zuma-game](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0488-zuma-game) |
 | [0546-remove-boxes](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0546-remove-boxes) |
+| [0638-shopping-offers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0638-shopping-offers) |
 | [1137-n-th-tribonacci-number](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1137-n-th-tribonacci-number) |
 ## Simulation
 |  |
@@ -1279,6 +1284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0494-target-sum) |
+| [0638-shopping-offers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0638-shopping-offers) |
 | [0956-tallest-billboard](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0956-tallest-billboard) |
 ## 0-1 Knapsack
 |  |
@@ -1377,6 +1383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0464-can-i-win](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0464-can-i-win) |
+| [0638-shopping-offers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0638-shopping-offers) |
 | [1349-maximum-students-taking-exam](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1349-maximum-students-taking-exam) |
 ## Sqrt Decomposition
 |  |
@@ -1529,4 +1536,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0638-shopping-offers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0638-shopping-offers) |
 <!---LeetCode Topics End-->
