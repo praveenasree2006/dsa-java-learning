@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0845-longest-mountain-in-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0845-longest-mountain-in-array) |
 | [0860-lemonade-change](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0867-transpose-matrix) |
+| [0879-profitable-schemes](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0879-profitable-schemes) |
 | [0881-boats-to-save-people](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0881-boats-to-save-people) |
 | [0883-projection-area-of-3d-shapes](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0892-surface-area-of-3d-shapes) |
@@ -449,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0678-valid-parenthesis-string) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0845-longest-mountain-in-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0845-longest-mountain-in-array) |
+| [0879-profitable-schemes](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0879-profitable-schemes) |
 | [0920-number-of-music-playlists](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0920-number-of-music-playlists) |
 | [0956-tallest-billboard](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0956-tallest-billboard) |
 | [0968-binary-tree-cameras](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0968-binary-tree-cameras) |
@@ -1297,12 +1299,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0494-target-sum) |
 | [0638-shopping-offers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0638-shopping-offers) |
+| [0879-profitable-schemes](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0879-profitable-schemes) |
 | [0956-tallest-billboard](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0956-tallest-billboard) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0494-target-sum) |
+| [0879-profitable-schemes](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0879-profitable-schemes) |
 | [0956-tallest-billboard](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0956-tallest-billboard) |
 ## Brainteaser
 |  |
