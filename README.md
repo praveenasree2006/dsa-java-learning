@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0413-arithmetic-slices](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0417-pacific-atlantic-water-flow) |
+| [0419-battleships-in-a-board](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0419-battleships-in-a-board) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0427-construct-quad-tree](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0427-construct-quad-tree) |
 | [0436-find-right-interval](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0436-find-right-interval) |
@@ -843,6 +844,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0388-longest-absolute-file-path](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0388-longest-absolute-file-path) |
 | [0399-evaluate-division](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0417-pacific-atlantic-water-flow) |
+| [0419-battleships-in-a-board](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0419-battleships-in-a-board) |
 | [0437-path-sum-iii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0437-path-sum-iii) |
 | [0508-most-frequent-subtree-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0508-most-frequent-subtree-sum) |
 | [0513-find-bottom-left-tree-value](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0513-find-bottom-left-tree-value) |
@@ -1258,6 +1260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0304-range-sum-query-2d-immutable) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0417-pacific-atlantic-water-flow](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0417-pacific-atlantic-water-flow) |
+| [0419-battleships-in-a-board](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0419-battleships-in-a-board) |
 | [0427-construct-quad-tree](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0427-construct-quad-tree) |
 | [0566-reshape-the-matrix](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0867-transpose-matrix) |
