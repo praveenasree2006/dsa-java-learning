@@ -355,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
@@ -663,6 +664,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3983-subsequence-after-one-replacement) |
 ## Enumeration
 |  |
@@ -1196,6 +1198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3894-traffic-signal-color) |
 ## Primality Test
 |  |
 | ------- |
