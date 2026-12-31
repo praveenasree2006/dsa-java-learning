@@ -484,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0629-k-inverse-pairs-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0629-k-inverse-pairs-array) |
 | [0638-shopping-offers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0638-shopping-offers) |
 | [0639-decode-ways-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0639-decode-ways-ii) |
+| [0664-strange-printer](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0664-strange-printer) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0678-valid-parenthesis-string) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
@@ -640,6 +641,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0639-decode-ways-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0639-decode-ways-ii) |
 | [0657-robot-return-to-origin](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0657-robot-return-to-origin) |
+| [0664-strange-printer](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0664-strange-printer) |
 | [0678-valid-parenthesis-string](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0680-valid-palindrome-ii) |
 | [0696-count-binary-substrings](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0696-count-binary-substrings) |
