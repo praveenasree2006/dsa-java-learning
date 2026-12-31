@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0927-three-equal-parts](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0927-three-equal-parts) |
 | [0929-unique-email-addresses](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0929-unique-email-addresses) |
 | [0941-valid-mountain-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0941-valid-mountain-array) |
+| [0942-di-string-match](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0942-di-string-match) |
 | [0944-delete-columns-to-make-sorted](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0944-delete-columns-to-make-sorted) |
 | [0956-tallest-billboard](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0956-tallest-billboard) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0961-n-repeated-element-in-size-2n-array) |
@@ -648,6 +649,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0925-long-pressed-name](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0925-long-pressed-name) |
 | [0929-unique-email-addresses](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0929-unique-email-addresses) |
+| [0942-di-string-match](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0942-di-string-match) |
 | [0944-delete-columns-to-make-sorted](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0944-delete-columns-to-make-sorted) |
 | [1021-remove-outermost-parentheses](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1021-remove-outermost-parentheses) |
 | [1078-occurrences-after-bigram](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1078-occurrences-after-bigram) |
@@ -749,6 +751,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0942-di-string-match](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1090-largest-values-from-labels](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1090-largest-values-from-labels) |
@@ -1058,6 +1061,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0917-reverse-only-letters](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0917-reverse-only-letters) |
 | [0922-sort-array-by-parity-ii](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0922-sort-array-by-parity-ii) |
 | [0925-long-pressed-name](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0925-long-pressed-name) |
+| [0942-di-string-match](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0942-di-string-match) |
 | [0977-squares-of-a-sorted-array](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0977-squares-of-a-sorted-array) |
 | [1332-remove-palindromic-subsequences](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1332-remove-palindromic-subsequences) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1385-find-the-distance-value-between-two-arrays) |
