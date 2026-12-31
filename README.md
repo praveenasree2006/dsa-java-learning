@@ -1455,6 +1455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0743-network-delay-time) |
 | [0924-minimize-malware-spread](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0924-minimize-malware-spread) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/praveenasree2006/dsa-java-learning/tree/master/2097-valid-arrangement-of-pairs) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/praveenasree2006/dsa-java-learning/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
