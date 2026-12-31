@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0399-evaluate-division) |
 | [0403-frog-jump](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0403-frog-jump) |
 | [0406-queue-reconstruction-by-height](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0406-queue-reconstruction-by-height) |
+| [0410-split-array-largest-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0410-split-array-largest-sum) |
 | [0413-arithmetic-slices](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0417-pacific-atlantic-water-flow) |
@@ -468,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0377-combination-sum-iv](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0377-combination-sum-iv) |
 | [0397-integer-replacement](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0397-integer-replacement) |
 | [0403-frog-jump](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0403-frog-jump) |
+| [0410-split-array-largest-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0410-split-array-largest-sum) |
 | [0413-arithmetic-slices](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0416-partition-equal-subset-sum) |
 | [0458-poor-pigs](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0458-poor-pigs) |
@@ -521,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0238-product-of-array-except-self) |
 | [0304-range-sum-query-2d-immutable](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0304-range-sum-query-2d-immutable) |
+| [0410-split-array-largest-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0410-split-array-largest-sum) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [1352-product-of-the-last-k-numbers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1352-product-of-the-last-k-numbers) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/praveenasree2006/dsa-java-learning/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -543,6 +546,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0352-data-stream-as-disjoint-intervals](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0354-russian-doll-envelopes](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0354-russian-doll-envelopes) |
 | [0400-nth-digit](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0400-nth-digit) |
+| [0410-split-array-largest-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0410-split-array-largest-sum) |
 | [0436-find-right-interval](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0436-find-right-interval) |
 | [0441-arranging-coins](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0441-arranging-coins) |
 | [0456-132-pattern](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0456-132-pattern) |
@@ -743,6 +747,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0334-increasing-triplet-subsequence) |
 | [0397-integer-replacement](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0397-integer-replacement) |
 | [0402-remove-k-digits](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0402-remove-k-digits) |
+| [0410-split-array-largest-sum](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0410-split-array-largest-sum) |
 | [0502-ipo](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0502-ipo) |
 | [0517-super-washing-machines](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0517-super-washing-machines) |
 | [0605-can-place-flowers](https://github.com/praveenasree2006/dsa-java-learning/tree/master/0605-can-place-flowers) |
